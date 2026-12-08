@@ -1,8 +1,8 @@
 class Airmind < Formula
   desc "Zero-dependency Zig + Apple Metal GPU inference engine and local coding agent"
   homepage "https://github.com/fxsjy/AirMind"
-  url "https://github.com/fxsjy/AirMind/releases/download/v0.1.5/airmind-v0.1.5-arm64-macos.tar.gz"
-  sha256 "d13ae8c4023bdcf505f73169a482129dc32e30a7aa48cafa9f92203825c49fd7"
+  url "https://github.com/fxsjy/AirMind/releases/download/v0.1.6/airmind-v0.1.6-arm64-macos.tar.gz"
+  sha256 "53adf4221a9f66670c6bbfdedc3b563eef900a8f3e35621000458c3a5c704506"
   license "MIT"
 
   depends_on arch: :arm64
@@ -26,7 +26,7 @@ class Airmind < Formula
   end
 
   test do
-    assert_match "airmind 0.1.5", shell_output("#{bin}/airmind --version")
+    assert_match "airmind 0.1.6", shell_output("#{bin}/airmind --version")
     assert_match "AirMind", shell_output("#{bin}/airmind --help")
   end
 end
