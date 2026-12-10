@@ -1,8 +1,8 @@
 class Airmind < Formula
   desc "Zero-dependency Zig + Apple Metal GPU inference engine and local coding agent"
   homepage "https://github.com/fxsjy/AirMind"
-  url "https://github.com/fxsjy/AirMind/releases/download/v0.3.1/airmind-v0.3.1-arm64-macos.tar.gz"
-  sha256 "fe903fa3900e72afc173eb5264d2903159301f8a334f2f8949b21027219fff1e"
+  url "https://github.com/fxsjy/AirMind/releases/download/v0.3.2/airmind-v0.3.2-arm64-macos.tar.gz"
+  sha256 "023c7c5010c566d23b7e0e6232993ae85f2b308288860eeefa657a261e87ca04"
   license "MIT"
 
   depends_on arch: :arm64
