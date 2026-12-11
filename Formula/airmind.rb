@@ -20,8 +20,6 @@ class Airmind < Formula
         - <=18 GiB RAM -> UD-IQ2_XXS (2-bit, ~21 GiB) + vision mmproj + DFlash2
         - >=24 GiB RAM -> GSQ-RCO-IQ3_XXS (3.25 bpw, 14.3 GiB GPU, 100.2% BF16 recovery) + vision mmproj + DFlash2
 
-      Optional mirror override:
-        HF_ENDPOINT=https://hf-mirror.com airmind setup
     EOS
   end
 
